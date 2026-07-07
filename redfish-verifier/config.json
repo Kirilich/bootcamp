@@ -1,0 +1,9 @@
+{
+  "base_url": "http://localhost:8080",
+  "schema_dir": "/home/desktop/schemas-csdl",
+  "start": "/redfish/v1",
+  "username": "admin",
+  "password": "admin",
+  "auth_header": "Authorization",
+  "verbose": true
+}
